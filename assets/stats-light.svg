@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="448" viewBox="0 0 960 448" role="img" aria-labelledby="title desc">
+<title id="title">Public open-source contributions</title>
+<desc id="desc">Merged pull requests created by XiaoArnav in public repositories, with other-owner contributions counted separately.</desc>
+<rect x="1" y="1" width="958" height="446" rx="14" fill="#f5eddf" stroke="#d6c5af"/>
+<text x="36" y="49" font-family="Georgia, serif" font-size="30" font-weight="400" fill="#392c3a">Open source</text>
+<text x="36" y="76" font-family="sans-serif" font-size="15" font-weight="400" fill="#685966">Merged pull requests · public repositories only</text>
+<rect x="36" y="98" width="288" height="89" rx="8" fill="#eee2d1"/>
+<text x="52" y="125" font-family="sans-serif" font-size="14" font-weight="400" fill="#685966">Merged PRs</text>
+<text x="52" y="164" font-family="sans-serif" font-size="31" font-weight="600" fill="#392c3a">—</text>
+<rect x="336" y="98" width="288" height="89" rx="8" fill="#eee2d1"/>
+<text x="352" y="125" font-family="sans-serif" font-size="14" font-weight="400" fill="#685966">Outside my account</text>
+<text x="352" y="164" font-family="sans-serif" font-size="31" font-weight="600" fill="#392c3a">—</text>
+<rect x="636" y="98" width="288" height="89" rx="8" fill="#eee2d1"/>
+<text x="652" y="125" font-family="sans-serif" font-size="14" font-weight="400" fill="#685966">Other-owner repos</text>
+<text x="652" y="164" font-family="sans-serif" font-size="31" font-weight="600" fill="#392c3a">—</text>
+<text x="36" y="224" font-family="sans-serif" font-size="19" font-weight="600" fill="#392c3a">Most contributed-to external repositories</text>
+<text x="36" y="271" font-family="sans-serif" font-size="16" font-weight="400" fill="#685966">Awaiting the first successful GitHub API refresh.</text>
+<text x="36" y="423" font-family="sans-serif" font-size="13" font-weight="400" fill="#685966">Initial card · no live statistics yet</text>
+</svg>
