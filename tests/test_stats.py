@@ -54,6 +54,33 @@ class ProfileTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             collect(lambda q, p: response([wrong]))
 
+    def test_copilot_excluded(self):
+        copilot = item(2)
+        copilot["user"] = {"login": "Copilot", "id": 198982749}
+        self.assertEqual(
+            collect(lambda q, p: response([item(1), copilot])),
+            ["external/example"]
+        )
+
+    def test_duplicate_copilot_rejected(self):
+        copilot = item(2)
+        copilot["user"] = {"login": "Copilot", "id": 198982749}
+        with self.assertRaises(RuntimeError):
+            collect(lambda q, p: response([copilot, copilot]))
+
+    def test_unrecognized_copilot_identity_rejected(self):
+        wrong = item(2)
+        wrong["user"] = {"login": "Copilot", "id": 123}
+        with self.assertRaises(ValueError):
+            collect(lambda q, p: response([wrong]))
+
+    def test_copilot_issue_rejected(self):
+        copilot = item(2)
+        copilot["user"] = {"login": "Copilot", "id": 198982749}
+        del copilot["pull_request"]
+        with self.assertRaises(ValueError):
+            collect(lambda q, p: response([copilot]))
+
     def test_svg_well_formed_and_escaped(self):
         stats = summarize(["other/a&b", "another/<tag>"])
         for theme in ("dark", "light"):

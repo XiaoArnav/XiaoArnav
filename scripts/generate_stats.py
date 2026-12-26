@@ -6,7 +6,6 @@ import collections
 import datetime as dt
 import html
 import json
-import os
 from pathlib import Path
 import urllib.parse
 import urllib.request
@@ -18,7 +17,7 @@ PAGE_SIZE = 100
 LIMIT = 1000
 
 
-def api_search(query, page, token):
+def api_search(query, page):
     params = urllib.parse.urlencode({
         "q": query, "per_page": PAGE_SIZE, "page": page,
         "sort": "created", "order": "asc",
@@ -26,7 +25,6 @@ def api_search(query, page, token):
     request = urllib.request.Request(
         f"{API}?{params}", headers={
             "Accept": "application/vnd.github+json",
-            "Authorization": f"Bearer {token}",
             "User-Agent": "XiaoArnav-profile-stats",
             "X-GitHub-Api-Version": "2022-11-28",
         })
@@ -71,14 +69,33 @@ def collect(search, username=USER, start=START, end=None):
         for item in items:
             if item["id"] in seen:
                 raise RuntimeError("Duplicate search result")
-            if item["user"]["login"].casefold() != username.casefold() or "pull_request" not in item:
-                raise ValueError("Unexpected author or item type")
-            seen[item["id"]] = repository_name(item)
+            author = item["user"]
+            login = author["login"].casefold()
+
+            if "pull_request" not in item:
+                raise ValueError("Unexpected item type")
+
+            repo = repository_name(item)
+
+            if author.get("id") == 198982749 and login in ("copilot", "copilot[bot]"):
+                seen[item["id"]] = None
+                continue
+
+            if login != username.casefold():
+                raise ValueError("Unexpected author")
+
+            seen[item["id"]] = repo
 
     if start > end:
         raise ValueError("Start date must precede end date")
     fetch(start, end)
-    return list(seen.values())
+    repositories = [repo for repo in seen.values() if repo is not None]
+    excluded = len(seen) - len(repositories)
+
+    if excluded:
+        print(f"Excluded Copilot-authored PRs: {excluded}")
+
+    return repositories
 
 
 def summarize(repositories, username=USER):
@@ -162,10 +179,7 @@ def main():
     stats = None
     date = None
     if not args.placeholder:
-        token = os.environ.get("GITHUB_TOKEN")
-        if not token:
-            parser.error("GITHUB_TOKEN is required for a live refresh")
-        stats = summarize(collect(lambda query, page: api_search(query, page, token)))
+        stats = summarize(collect(api_search))
         date = dt.datetime.now(dt.timezone.utc).date().isoformat()
         print(f"Public merged PRs: {stats['total']}; other-owner PRs: {stats['external']}; repositories: {stats['repos']}")
     args.out.mkdir(parents=True, exist_ok=True)
