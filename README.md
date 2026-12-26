@@ -6,6 +6,8 @@ I'm Arnav Patel, a BTech AI/ML student exploring numerical computing, software e
 
 [Portfolio](https://xiaoarnav.github.io/Protfolio/) · [Open source](#open-source) · [Projects](#projects) · [LinkedIn](https://www.linkedin.com/in/arnavpatel369/) · [DEV](https://dev.to/polymath_arnav)
 
+![Focus](https://img.shields.io/badge/Focus-Numerical%20computing%20%C2%B7%20Systems%20engineering%20%C2%B7%20AI%2FML-79536E?style=flat&labelColor=392E42)
+
 ## Open source
 
 <a href="https://github.com/search?q=author%3AXiaoArnav+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests">
