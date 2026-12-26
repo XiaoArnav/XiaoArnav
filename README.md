@@ -38,4 +38,4 @@ I'm Arnav Patel, a first-year BTech AI/ML student exploring numerical computing,
 
 Numerical algorithms, statistical computing, Rust, PostgreSQL, AI systems, and open-source engineering.
 
-<sub>Public pull request cards are generated using the GitHub Search API. Contributions outside my account are counted by repository owner, not by project membership. Updated by <a href=".github/workflows/refresh-stats.yml">GitHub Actions</a>.</sub>
+<sub>Public pull request cards are generated using the GitHub Search API. Copilot-authored pull requests are excluded. Contributions outside my account are counted by repository owner, not by project membership. Updated by <a href=".github/workflows/refresh-stats.yml">GitHub Actions</a>.</sub>

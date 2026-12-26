@@ -24,8 +24,6 @@ jobs:
       - name: Verify generator
         run: python3 -m unittest discover -s tests -v
       - name: Fetch public statistics and render cards
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/generate_stats.py --out "$RUNNER_TEMP/profile-cards"
       - name: Publish generated cards to their own branch
         shell: bash
