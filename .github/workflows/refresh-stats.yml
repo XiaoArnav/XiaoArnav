@@ -1,0 +1,56 @@
+name: Refresh profile statistics
+
+on:
+  schedule:
+    - cron: '23 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-stats
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'XiaoArnav/XiaoArnav' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify generator
+        run: python3 -m unittest discover -s tests -v
+      - name: Fetch public statistics and render cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/generate_stats.py --out "$RUNNER_TEMP/profile-cards"
+      - name: Publish generated cards to their own branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          if git ls-remote --exit-code --heads origin refs/heads/profile-stats >/dev/null; then
+            git fetch origin refs/heads/profile-stats:refs/remotes/origin/profile-stats
+            git switch -c profile-stats --track origin/profile-stats
+          else
+            status=$?
+            if [ "$status" -ne 2 ]; then
+              echo "Cannot verify stats branch; refusing to publish."
+              exit "$status"
+            fi
+            git switch --orphan profile-stats
+          fi
+          mkdir -p assets
+          cp "$RUNNER_TEMP/profile-cards/stats-dark.svg" assets/stats-dark.svg
+          cp "$RUNNER_TEMP/profile-cards/stats-light.svg" assets/stats-light.svg
+          git add -- assets/stats-dark.svg assets/stats-light.svg
+          if git diff --cached --quiet; then
+            echo "Cards unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh public contribution cards"
+          git push origin HEAD:refs/heads/profile-stats

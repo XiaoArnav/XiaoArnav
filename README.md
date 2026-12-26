@@ -1,16 +1,41 @@
-## Hi there 👋
+<p align="center">
+  <img src="assets/banner.png" width="100%" alt="Polymath — an illustrated skeleton in a moonlit study. Time will tell. The work will remain.">
+</p>
 
-<!--
-**XiaoArnav/XiaoArnav** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Arnav Patel, a first-year BTech AI/ML student exploring numerical computing, software engineering, and intelligent systems. I enjoy understanding why things break, improving existing systems, and building things that solve real problems.
 
-Here are some ideas to get you started:
+[Portfolio](https://xiaoarnav.github.io/Protfolio/) · [Open source](#open-source) · [Projects](#projects) · [LinkedIn](https://www.linkedin.com/in/arnavpatel369/) · [DEV](https://dev.to/polymath_arnav)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Open source
+
+<a href="https://github.com/search?q=author%3AXiaoArnav+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/XiaoArnav/XiaoArnav/profile-stats/assets/stats-dark.svg">
+    <img src="https://raw.githubusercontent.com/XiaoArnav/XiaoArnav/profile-stats/assets/stats-light.svg" width="100%" alt="Public merged pull requests and contributions to other owners' repositories.">
+  </picture>
+</a>
+
+### Selected work
+
+| Project | Contribution |
+| :--- | :--- |
+| [pgQuant](https://github.com/pranshu05/pgQuant) | [#137](https://github.com/pranshu05/pgQuant/pull/137) Optimized hierarchical risk parity clustering. |
+| pgQuant | [#117](https://github.com/pranshu05/pgQuant/pull/117) Implemented mergeable rolling variance summaries. |
+| pgQuant | [#106](https://github.com/pranshu05/pgQuant/pull/106) Added rolling covariance matrices. |
+| pgQuant | [#101](https://github.com/pranshu05/pgQuant/pull/101) Stabilized EWMA covariance for small decay parameters. |
+| pgQuant | [#97](https://github.com/pranshu05/pgQuant/pull/97) Validated non-finite portfolio sorting values. |
+
+[Browse all public merged pull requests](https://github.com/search?q=author%3AXiaoArnav+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests).
+
+## Projects
+
+| Project | Focus |
+| :--- | :--- |
+| [avir](https://github.com/XiaoArnav/avir) | Air quality intelligence and environmental data. |
+| Shlita | Exploring financial controls for autonomous AI agents. |
+
+## Currently exploring
+
+Numerical algorithms, statistical computing, Rust, PostgreSQL, AI systems, and open-source engineering.
+
+<sub>Public pull request cards are generated using the GitHub Search API. Contributions outside my account are counted by repository owner, not by project membership. Updated by <a href=".github/workflows/refresh-stats.yml">GitHub Actions</a>.</sub>
