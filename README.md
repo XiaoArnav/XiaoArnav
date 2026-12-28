@@ -6,8 +6,6 @@ I'm Arnav Patel, a BTech AI/ML student exploring numerical computing, software e
 
 [Portfolio](https://xiaoarnav.github.io/Protfolio/) · [Open source](#open-source) · [Projects](#projects) · [LinkedIn](https://www.linkedin.com/in/arnavpatel369/) · [DEV](https://dev.to/polymath_arnav)
 
-![Focus](https://img.shields.io/badge/Focus-Numerical%20computing%20%C2%B7%20Systems%20engineering%20%C2%B7%20AI%2FML-79536E?style=flat&labelColor=392E42)
-
 ## Open source
 
 <a href="https://github.com/search?q=author%3AXiaoArnav+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests">
@@ -17,15 +15,21 @@ I'm Arnav Patel, a BTech AI/ML student exploring numerical computing, software e
   </picture>
 </a>
 
-### Selected work
+### Selected engineering contributions
 
-| Project | Contribution |
+[pgQuant](https://github.com/pranshu05/pgQuant) · Quantitative finance and numerical computing in Rust and PostgreSQL.
+
+| Contribution | Engineering outcome |
 | :--- | :--- |
-| [pgQuant](https://github.com/pranshu05/pgQuant) | [#137](https://github.com/pranshu05/pgQuant/pull/137) Optimized hierarchical risk parity clustering, achieving up to 24.63× speedup. |
-| pgQuant | [#117](https://github.com/pranshu05/pgQuant/pull/117) 	Improved numerical stability in rolling volatility calculations. |
-| pgQuant | [#106](https://github.com/pranshu05/pgQuant/pull/106) 	Implemented efficient rolling covariance matrices, achieving up to 54.38× speedup in PostgreSQL. |
-| pgQuant | [#101](https://github.com/pranshu05/pgQuant/pull/101)  Resolved numerical instability in EWMA covariance estimation. |
-| pgQuant | [#97](https://github.com/pranshu05/pgQuant/pull/97)  Strengthened input validation in portfolio sorting. |
+| [Spectral covariance diagnostics](https://github.com/pranshu05/pgQuant/pull/157) | Numerical rank, eigenvalue diagnostics and positive semidefinite classification. Verified against 360 independent numerical scenarios. |
+| [Oracle Approximating Shrinkage](https://github.com/pranshu05/pgQuant/pull/154) | Implemented a covariance estimator evaluated across 7,200 Gaussian datasets. |
+| [Hierarchical Risk Parity](https://github.com/pranshu05/pgQuant/pull/137) | Achieved up to 24.63× clustering speedup and 73.87% lower peak process memory in tested workloads. |
+| [Rolling covariance](https://github.com/pranshu05/pgQuant/pull/106) | Implemented mergeable statistical summaries, achieving up to 54.38× speedup in tested PostgreSQL workloads. |
+| [Rolling volatility](https://github.com/pranshu05/pgQuant/pull/117) | Introduced numerically stable rolling computation with amortized linear time complexity. |
+| [EWMA covariance](https://github.com/pranshu05/pgQuant/pull/101) | Corrected numerical instability for extremely small decay parameters. |
+| [Release engineering](https://github.com/pranshu05/pgQuant/pull/141) | Gated release publication on successful PostgreSQL CI verification. |
+
+Additional correctness improvements: [constrained optimization](https://github.com/pranshu05/pgQuant/pull/95), [Fama–French factors](https://github.com/pranshu05/pgQuant/pull/92), [portfolio sorting validation](https://github.com/pranshu05/pgQuant/pull/97), [cumulative returns](https://github.com/pranshu05/pgQuant/pull/88) and [portfolio bucketing](https://github.com/pranshu05/pgQuant/pull/82).
 
 [Browse all public merged pull requests](https://github.com/search?q=author%3AXiaoArnav+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests).
 
@@ -33,8 +37,16 @@ I'm Arnav Patel, a BTech AI/ML student exploring numerical computing, software e
 
 | Project | Focus |
 | :--- | :--- |
-| [avir](https://github.com/XiaoArnav/avir) | 	Air quality analytics and environmental intelligence. |
-| Shlita | 	Financial infrastructure and spending controls for autonomous AI agents. |
+| [avir](https://github.com/XiaoArnav/avir) | Environmental intelligence, geospatial visualization and air quality analytics. |
+| Shlita | Financial infrastructure and spending controls for autonomous AI agents. |
+
+### Collaborative projects
+
+| Project | Contributions |
+| :--- | :--- |
+| [SocioTrack](https://github.com/stillzepta/sociotrack) | Intelligent systems, persistent agent memory, workspace security and deployment reliability. |
+| [NOËL](https://github.com/AbsoluteKarthik/noel-christmas-rush) | Game engine development, collision systems, procedural rendering and responsive interfaces. |
+| [ShipSafe](https://github.com/stillzepta/shipsafe) | Technical documentation and architecture specifications. |
 
 ## Technical interests
 
