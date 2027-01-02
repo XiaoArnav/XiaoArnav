@@ -6,10 +6,10 @@
 <text x="36" y="76" font-family="sans-serif" font-size="15" font-weight="400" fill="#c3b2aa">Merged pull requests · public repositories only</text>
 <rect x="36" y="98" width="288" height="89" rx="8" fill="#282332"/>
 <text x="52" y="125" font-family="sans-serif" font-size="14" font-weight="400" fill="#c3b2aa">Merged PRs</text>
-<text x="52" y="164" font-family="sans-serif" font-size="31" font-weight="600" fill="#ead7bb">136</text>
+<text x="52" y="164" font-family="sans-serif" font-size="31" font-weight="600" fill="#ead7bb">138</text>
 <rect x="336" y="98" width="288" height="89" rx="8" fill="#282332"/>
 <text x="352" y="125" font-family="sans-serif" font-size="14" font-weight="400" fill="#c3b2aa">Outside my account</text>
-<text x="352" y="164" font-family="sans-serif" font-size="31" font-weight="600" fill="#ead7bb">73</text>
+<text x="352" y="164" font-family="sans-serif" font-size="31" font-weight="600" fill="#ead7bb">74</text>
 <rect x="636" y="98" width="288" height="89" rx="8" fill="#282332"/>
 <text x="652" y="125" font-family="sans-serif" font-size="14" font-weight="400" fill="#c3b2aa">Other-owner repos</text>
 <text x="652" y="164" font-family="sans-serif" font-size="31" font-weight="600" fill="#ead7bb">5</text>
@@ -24,8 +24,8 @@
 <text x="865" y="289" font-family="sans-serif" font-size="14" font-weight="600" fill="#ead7bb">21</text>
 <text x="36" y="319" font-family="sans-serif" font-size="14" font-weight="400" fill="#ead7bb">pranshu05/pgQuant</text>
 <rect x="440" y="308" width="405" height="10" rx="5" fill="#282332"/>
-<rect x="440" y="308" width="289.29" height="10" rx="5" fill="#b36b73"/>
-<text x="865" y="319" font-family="sans-serif" font-size="14" font-weight="600" fill="#ead7bb">20</text>
+<rect x="440" y="308" width="303.75" height="10" rx="5" fill="#b36b73"/>
+<text x="865" y="319" font-family="sans-serif" font-size="14" font-weight="600" fill="#ead7bb">21</text>
 <text x="36" y="349" font-family="sans-serif" font-size="14" font-weight="400" fill="#ead7bb">VIKAS-555/My_Bucket_List</text>
 <rect x="440" y="338" width="405" height="10" rx="5" fill="#282332"/>
 <rect x="440" y="338" width="43.39" height="10" rx="5" fill="#b36b73"/>
